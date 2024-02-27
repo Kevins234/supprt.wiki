@@ -1,0 +1,1 @@
+[apple logo](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwallpapersmug.com%2Fw%2Fdownload%2F3840x2400%2Fapple-logo-minimal-colorful-edb6ad27553&psig=AOvVaw0MSBjgkmfuWcm9tq1dJdCA&ust=1709121512207000&source=images&cd=vfe&opi=89978449&ved=0CBMQjRxqFwoTCNjU0OPwzIQDFQAAAAAdAAAAABAE)
